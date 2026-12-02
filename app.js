@@ -51,12 +51,12 @@
 
     const visibleQuestion = message || (file ? `कृपया ही फाइल समजावून सांगा: ${file.name}` : '');
     addBubble(visibleQuestion, 'me');
-    const pending = addBubble('उत्तर तयार होत आहे…', 'mitra', 'AI MITRA');
+    const pending = addBubble('उत्तर तयार होत आहे…', 'mitra', 'एआय मित्र');
     pending.setAttribute('aria-label', 'उत्तर तयार होत आहे');
     sendButton.disabled = true;
     sendButton.setAttribute('aria-busy', 'true');
     input.disabled = true;
-    note.textContent = 'AI उत्तर तयार करत आहे. कृपया थांबा…';
+    note.textContent = 'एआय उत्तर तयार करत आहे. कृपया थांबा…';
 
     const data = new FormData();
     data.append('message', message);
@@ -67,7 +67,7 @@
       if (!response.ok) throw new Error(result.detail || 'काहीतरी चुकलं. कृपया पुन्हा प्रयत्न करा.');
       pending.replaceChildren();
       const label = document.createElement('small');
-      label.textContent = 'AI MITRA';
+      label.textContent = 'एआय मित्र';
       const answer = document.createElement('div');
       answer.textContent = result.answer || 'उत्तर उपलब्ध नाही.';
       pending.append(label, answer);
