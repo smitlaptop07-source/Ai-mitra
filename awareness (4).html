@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<!-- PAGE 5: एआय Awareness. The header, menu and footer are the same as the other pages. -->
+<html lang="mr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>एआय जागरूकता – एआय मित्र</title>
+  <meta name="description" content="ChatGPT, Gemini, Claude सारखे एआय मॉडेल्स कोणते, ते कशासाठी वापरतात आणि Claude ने स्वतःबद्दल सांगितलेली खरी माहिती, सोप्या मराठीत.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500;0,9..144,700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">AI <span>Mitra</span></a>
+
+      <ul class="desktop-links">
+        <li><a href="how-it-works.html">कसं चालतं</a></li>
+        <li><a href="ask.html">शंका विचारा</a></li>
+        <li><a href="topics.html">विषय</a></li>
+        <li><a class="active" href="awareness.html">एआय जागरूकता</a></li>
+      </ul>
+
+      <div class="header-buttons">
+        <a class="main-button main-button-small" href="ask.html">विचारा</a>
+        <button class="menu-button" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-label="मेनू उघडा">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M4 8h16M4 16h11"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== MENU THAT SLIDES IN (phones) ===================== -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="menu">
+    <div class="offcanvas-header">
+      <a class="brand" href="index.html">AI <span>Mitra</span></a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="बंद करा"></button>
+    </div>
+    <div class="offcanvas-body">
+      <a class="menu-link" href="how-it-works.html">कसं चालतं <small>०१</small></a>
+      <a class="menu-link" href="ask.html">शंका विचारा <small>०२</small></a>
+      <a class="menu-link" href="topics.html">विषय <small>०३</small></a>
+      <a class="menu-link active" href="awareness.html">एआय जागरूकता <small>०४</small></a>
+
+      <a class="main-button" href="ask.html">
+        पहिला प्रश्न विचारा
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+
+  <main>
+
+    <!-- Top part of the page -->
+    <section class="page-head">
+      <div class="container">
+        <div class="eyebrow">एआय जागरूकता</div>
+        <h1>एआय खरंच काय आहे?</h1>
+        <p>कोणते एआय आहेत, ते कशासाठी वापरतात, आणि एका एआयने स्वतःबद्दल सांगितलेलं खरं, सोप्या मराठीत.</p>
+      </div>
+    </section>
+
+
+    <!-- ---------- 1. How an एआय model learns ---------- -->
+    <section class="section">
+      <div class="container">
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-lg-4">
+            <h2>एआय मॉडेल कसं शिकतं?</h2>
+          </div>
+          <div class="col-lg-8">
+            <p class="aware-lead">
+              ChatGPT, Gemini आणि Claude यांना <b>भाषा मॉडेल</b> (Large Language Model) म्हणतात.
+              त्यांना प्रचंड मोठ्या प्रमाणातला मजकूर वाचायला दिला जातो आणि ते शिकतात की एखाद्या वाक्यात पुढे कोणता शब्द येण्याची शक्यता सर्वात जास्त आहे.
+            </p>
+            <p class="aware-note">
+              याच सरावातून ते लिहू, समजावू आणि उत्तरं देऊ शकतात. म्हणूनच त्यांचं उत्तर वाचताना अगदी बरोबर वाटतं,
+              पण कधी कधी ते चुकीचं उत्तरही तितक्याच आत्मविश्वासाने देतात.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- 2. Popular एआय models and what they are used for ---------- -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-lg-4">
+            <h2>प्रसिद्ध एआय आणि त्यांचा उपयोग</h2>
+            <p class="section-intro mb-0">वेगवेगळ्या कंपन्यांनी बनवलेले हे एआय, प्रत्येकाची आपली खासियत आहे.</p>
+          </div>
+          <div class="col-lg-8">
+
+            <ul class="model-list">
+              <li class="model">
+                <h3>ChatGPT <small>OpenAI</small></h3>
+                <p>जगात सर्वात जास्त वापरला जाणारा एआय चॅट. लेखन, प्रश्नोत्तरं, कोडिंग आणि चित्र तयार करण्यासाठी वापरतात.</p>
+              </li>
+              <li class="model">
+                <h3>Gemini <small>Google</small></h3>
+                <p>Google Search, Gmail आणि Docs मध्ये बसलेलं. फोटो, व्हिडिओ आणि मोठे दस्तऐवज समजण्यात चांगलं.</p>
+                <span class="model-tag">एआय मित्र मागे हेच आहे</span>
+              </li>
+              <li class="model">
+                <h3>Claude <small>Anthropic</small></h3>
+                <p>सविस्तर लेखन, लांब दस्तऐवज वाचणं आणि कोडिंगसाठी ओळखलं जातं. Haiku (जलद), Sonnet (मध्यम) आणि Opus (सर्वात सक्षम) अशा आकारांत येतं.</p>
+              </li>
+              <li class="model">
+                <h3>Copilot <small>Microsoft</small></h3>
+                <p>Word, Excel, PowerPoint आणि Windows मध्ये बसलेलं. ऑफिस आणि अभ्यासाची कामं सोपी करतं.</p>
+              </li>
+              <li class="model">
+                <h3>मेटा एआय <small>Meta</small></h3>
+                <p>WhatsApp, Instagram आणि Facebook मध्येच वापरता येतं. Meta च्या Llama मॉडेल्सवर आधारित आहे.</p>
+              </li>
+            </ul>
+
+            <p class="model-note">
+              ही यादी डिसेंबर २०२६ ची आहे. नवीन एआय आणि त्यांच्या आवृत्त्या खूप वेगाने बदलतात.
+              बहुतेक एआय अॅप्ससाठी वयाची अट असते, म्हणून नवीन अॅप वापरण्याआधी पालक किंवा शिक्षकांना विचारा.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- 3. Claude talks about itself (written in first person) ---------- -->
+    <section class="section">
+      <div class="container">
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-lg-4">
+            <h2>आता एआय स्वतःच सांगतो.</h2>
+            <p class="section-intro mb-0">एआय बद्दल जाणून घ्यायचं तर एआय ला विचारणंच बरं. हा मजकूर Claude ने स्वतःबद्दल लिहिला आहे.</p>
+          </div>
+          <div class="col-lg-8">
+            <div class="chat-box">
+
+              <div class="chat-head">
+                <span>Claude</span>
+                <span class="chat-tag">स्वतःबद्दल</span>
+              </div>
+
+              <div class="chat-body">
+
+                <div class="bubble me">तू कोण आहेस?</div>
+                <div class="bubble mitra">
+                  <small>CLAUDE</small>
+                  मी Claude आहे, Anthropic कंपनीने बनवलेलं एआय. मी माणूस नाही, एक कॉम्प्युटर प्रोग्राम आहे.
+                  प्रचंड मजकूर वाचून मी बोलायला आणि विचार करायला शिकलं आहे.
+                </div>
+
+                <div class="bubble me">तुला काय काय जमतं?</div>
+                <div class="bubble mitra">
+                  <small>CLAUDE</small>
+                  मला अवघड विषय सोप्या शब्दांत समजावता येतात, उदाहरणं देता येतात आणि निबंध किंवा पत्र लिहायला मदत करता येते.
+                  मराठी-इंग्रजी भाषांतर, गणिताचे प्रश्न आणि कोडिंगही जमतं. फोटो दाखवला तर त्यातला मजकूर किंवा आकृती वाचून सांगता येते.
+                </div>
+
+                <div class="bubble me">तुझी चूक होते का?</div>
+                <div class="bubble mitra">
+                  <small>CLAUDE</small>
+                  हो, होते. उत्तर खात्रीशीर वाटलं तरी ते चुकीचं असू शकतं, विशेषतः आकडेमोड, तारखा आणि नावांमध्ये.
+                  माझं शिक्षण एका ठराविक तारखेपर्यंतच्या माहितीवर झालं आहे, म्हणून अगदी नवीन घटना मला माहीत नसू शकतात.
+                  परीक्षेसाठीचं महत्त्वाचं उत्तर पुस्तकात किंवा शिक्षकांकडे जरूर तपासा.
+                </div>
+
+                <div class="bubble me">माझा गृहपाठ करून देशील का?</div>
+                <div class="bubble mitra">
+                  <small>CLAUDE</small>
+                  मी समजावून सांगेन, पायऱ्या दाखवेन आणि तुम्ही लिहिलेलं तपासेन. पण लिहिण्याचं काम तुमचं असू द्या.
+                  परीक्षेत मी तुमच्या बाजूला बसू शकत नाही, तेव्हा तुम्हालाच जमलं पाहिजे.
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- 4. Fact or mistake? (interactive) ---------- -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-lg-4">
+            <h2>खरं की चूक?</h2>
+            <p class="section-intro mb-0">चार वाक्यं वाचा आणि तुमचं उत्तर निवडा.</p>
+          </div>
+          <div class="col-lg-8">
+
+            <div class="quiz" id="quiz">
+
+              <fieldset class="quiz-q" data-answer="false">
+                <legend>सगळे एआय एकसारखेच असतात आणि एकच उत्तर देतात.</legend>
+                <div class="quiz-choices">
+                  <button type="button" class="quiz-btn" data-choice="true">खरं</button>
+                  <button type="button" class="quiz-btn" data-choice="false">चूक</button>
+                </div>
+                <p class="quiz-feedback" role="status" hidden></p>
+                <template>प्रत्येक एआय वेगळ्या कंपनीने, वेगळ्या पद्धतीने बनवलेलं असतं. एकाच प्रश्नाची उत्तरं वेगळी असू शकतात, म्हणून तपासून पाहा.</template>
+              </fieldset>
+
+              <fieldset class="quiz-q" data-answer="false">
+                <legend>एआय नेहमी बरोबरच उत्तर देतं.</legend>
+                <div class="quiz-choices">
+                  <button type="button" class="quiz-btn" data-choice="true">खरं</button>
+                  <button type="button" class="quiz-btn" data-choice="false">चूक</button>
+                </div>
+                <p class="quiz-feedback" role="status" hidden></p>
+                <template>एआय कधी कधी चुकतं. महत्त्वाचं उत्तर शिक्षक किंवा पाठ्यपुस्तकात तपासा.</template>
+              </fieldset>
+
+              <fieldset class="quiz-q" data-answer="false">
+                <legend>एआय ला माझं नाव, पत्ता आणि फोन नंबर सांगायला हरकत नाही.</legend>
+                <div class="quiz-choices">
+                  <button type="button" class="quiz-btn" data-choice="true">खरं</button>
+                  <button type="button" class="quiz-btn" data-choice="false">चूक</button>
+                </div>
+                <p class="quiz-feedback" role="status" hidden></p>
+                <template>वैयक्तिक माहिती कधीही लिहू नका. ती कोण वाचेल हे आपल्याला माहीत नसतं.</template>
+              </fieldset>
+
+              <fieldset class="quiz-q" data-answer="true">
+                <legend>उत्तर समजलं नाही, तर "आणखी सोप्या शब्दांत सांग" असं पुन्हा विचारता येतं.</legend>
+                <div class="quiz-choices">
+                  <button type="button" class="quiz-btn" data-choice="true">खरं</button>
+                  <button type="button" class="quiz-btn" data-choice="false">चूक</button>
+                </div>
+                <p class="quiz-feedback" role="status" hidden></p>
+                <template>अगदी बरोबर. समजेपर्यंत विचारत राहा, यात लाजण्यासारखं काही नाही.</template>
+              </fieldset>
+
+              <p class="quiz-score" id="quizScore" role="status" hidden></p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- 5. Safe use rules ---------- -->
+    <section class="section">
+      <div class="container">
+        <div class="row gy-4 gx-lg-5">
+          <div class="col-lg-4">
+            <h2>सुरक्षित वापराचे नियम</h2>
+            <p class="section-intro mb-0">हे चार नियम पाळले की कोणताही एआय तुमचा चांगला मित्र ठरतो.</p>
+          </div>
+          <div class="col-lg-8">
+            <ul class="ways-list">
+              <li class="way">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
+                <div>
+                  <h3>वैयक्तिक माहिती जपा</h3>
+                  <p>नाव, पत्ता, फोन नंबर, शाळेचं नाव आणि पासवर्ड एआय ला देऊ नका.</p>
+                </div>
+              </li>
+              <li class="way">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+                <div>
+                  <h3>महत्त्वाचं उत्तर तपासा</h3>
+                  <p>परीक्षेसाठी किंवा गृहपाठासाठी वापरण्याआधी पुस्तक किंवा शिक्षकांकडून खात्री करा.</p>
+                </div>
+              </li>
+              <li class="way">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>
+                <div>
+                  <h3>आधी स्वतः विचार करा</h3>
+                  <p>प्रयत्न करून अडलात, तेव्हा एआय ला विचारा. मग शिकणं खरं होतं.</p>
+                </div>
+              </li>
+              <li class="way">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M17 11a3 3 0 100-6M21 20c0-2.4-1.5-4.4-3.6-5.4"/></svg>
+                <div>
+                  <h3>विचित्र वाटलं तर मोठ्यांना सांगा</h3>
+                  <p>काही अयोग्य किंवा भीती वाटणारं दिसलं, तर लगेच पालक किंवा शिक्षकांना सांगा.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Closing band with one button -->
+    <section class="end-cta">
+      <div class="container">
+        <h2>आता एआय मित्र ला एक प्रश्न विचारून पहा.</h2>
+        <a href="ask.html" class="main-button">
+          पहिला प्रश्न विचारा
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div><span class="brand">AI <span>Mitra</span></span> · मराठी विद्यार्थ्यांसाठी बनवलेलं.</div>
+      <div>© 2026 एआय मित्र</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Small script for the "खरं की चूक?" cards. Self-contained, so app.py needs no change for it. -->
+  <script>
+    (function () {
+      var quiz = document.getElementById('quiz');
+      if (!quiz) return;
+      var questions = quiz.querySelectorAll('.quiz-q');
+      var scoreEl = document.getElementById('quizScore');
+      var toMarathi = function (n) { return String(n).replace(/\d/g, function (d) { return '०१२३४५६७८९'[d]; }); };
+      var answered = 0, correct = 0;
+
+      questions.forEach(function (q) {
+        var buttons = q.querySelectorAll('.quiz-btn');
+        var feedback = q.querySelector('.quiz-feedback');
+        var explain = q.querySelector('template').content.textContent.trim();
+
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (q.dataset.done) return;
+            q.dataset.done = '1';
+            var right = btn.dataset.choice === q.dataset.answer;
+            answered++;
+            if (right) correct++;
+
+            buttons.forEach(function (b) {
+              b.disabled = true;
+              if (b.dataset.choice === q.dataset.answer) b.classList.add('is-right');
+            });
+            if (!right) btn.classList.add('is-wrong');
+
+            feedback.textContent = (right ? 'बरोबर! ' : 'थोडं चुकलं. ') + explain;
+            feedback.hidden = false;
+
+            if (answered === questions.length) {
+              scoreEl.textContent = 'तुमचे ' + toMarathi(correct) + ' / ' + toMarathi(questions.length) +
+                (correct === questions.length ? ' बरोबर. उत्तम, तुम्ही एआय बद्दल जागरूक आहात!' : ' बरोबर. वर पुन्हा वाचा आणि पुन्हा पहा.');
+              scoreEl.hidden = false;
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
