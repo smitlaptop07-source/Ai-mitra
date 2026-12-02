@@ -1,6 +1,6 @@
 /* =====================================================================
    AI MITRA: style.css
-   This one file styles all 4 pages.
+   This one file styles all 5 pages.
    It is loaded AFTER Bootstrap, so when both say something about the
    same thing, our rule wins.
 
@@ -27,6 +27,7 @@
    16. Tablet screens (768px and up)
    17. Desktop screens (992px and up)
    18. "Reduce motion" setting
+   19. AI awareness page (awareness.html)
    ===================================================================== */
 
 
@@ -1086,3 +1087,157 @@ a {
 /* Backend-powered chat response formatting */
 .bubble > div { white-space: pre-wrap; overflow-wrap: anywhere; }
 .composer .main-button:disabled { opacity: 0.65; cursor: wait; }
+
+
+/* ---------------------------------------------------------------------
+   19. AI AWARENESS PAGE (awareness.html)
+   Re-uses .page-head, .section, .ways-list and .end-cta from above.
+   New pieces: intro text, "helps / can be wrong" panels, and the
+   "खरं की चूक?" cards. Same flat borders and colours as the chat box.
+   --------------------------------------------------------------------- */
+
+/* Intro text in the "AI म्हणजे काय?" section */
+.aware-lead {
+  max-width: 36rem;
+  font-size: 1.25rem;
+  line-height: 1.75;
+  margin: 0 0 1rem;
+}
+.aware-note {
+  max-width: 36rem;
+  margin: 0;
+  padding-left: .9rem;
+  border-left: 3px solid var(--highlight);
+  color: var(--muted);
+}
+
+/* Two panels: what AI helps with / where AI can be wrong.
+   Phones: stacked. Tablets and up: side by side (see below). */
+.compare {
+  display: grid;
+  gap: 1rem;
+}
+.compare-col {
+  background: #fff;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  padding: 1.1rem 1.1rem 1.2rem;
+}
+.compare-col h3 {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0 0 .75rem;
+  font-size: 1.2rem;
+}
+.compare-help h3 .icon { color: var(--accent); stroke-width: 2.2; }
+.compare-limit {
+  background: #FFF9E0;                 /* very light yellow, to say "careful" */
+}
+.compare-limit h3 .icon { color: var(--ink); stroke-width: 2.2; }
+.compare-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.compare-col li {
+  padding: .55rem 0;
+  border-top: 1px solid var(--line);
+}
+.compare-limit li {
+  border-top-color: #EBDD9A;
+}
+
+/* "खरं की चूक?" cards */
+.quiz {
+  display: grid;
+  gap: 1rem;
+}
+.quiz-q {
+  margin: 0;
+  padding: 1rem 1rem 1.1rem;
+  background: #fff;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  min-width: 0;                         /* stops long text from stretching a fieldset */
+}
+.quiz-q legend {
+  float: left;                          /* a floated legend behaves like normal text inside a fieldset */
+  width: 100%;
+  margin: 0 0 .85rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.quiz-choices {
+  clear: both;
+  display: flex;
+  gap: .6rem;
+}
+.quiz-btn {
+  flex: 1;
+  min-height: 48px;
+  padding: 0 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color .15s, color .15s;
+}
+.quiz-btn:not(:disabled):active {
+  background: var(--highlight);
+}
+.quiz-btn:disabled {
+  cursor: default;
+}
+/* After answering: the right answer turns blue, a wrong pick gets a yellow
+   fill and a line through it, so colour is not the only signal. */
+.quiz-btn.is-right {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.quiz-btn.is-wrong {
+  background: var(--highlight);
+  text-decoration: line-through;
+}
+.quiz-btn:disabled:not(.is-right):not(.is-wrong) {
+  opacity: .55;
+}
+.quiz-feedback {
+  margin: .85rem 0 0;
+  padding-left: .8rem;
+  border-left: 3px solid var(--accent);
+  color: var(--ink);
+}
+.quiz-score {
+  margin: .25rem 0 0;
+  padding: 1rem 1.1rem;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .compare {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .compare-col {
+    padding: 1.4rem 1.4rem 1.5rem;
+    box-shadow: 6px 6px 0 var(--ink);   /* same flat shadow as the chat box */
+  }
+  .quiz-q {
+    padding: 1.25rem 1.4rem 1.35rem;
+  }
+  .quiz-choices {
+    max-width: 22rem;
+  }
+  .quiz-btn:not(:disabled):hover {
+    background: var(--highlight);
+  }
+}
